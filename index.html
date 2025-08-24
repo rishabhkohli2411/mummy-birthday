@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Happy 50th Birthday, Mummy!</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="./styles.css" />
+	<meta name="theme-color" content="#1b1833" />
+</head>
+<body>
+	<header class="hero">
+		<div class="hero__content container">
+			<div class="hero__text">
+				<h1 class="hero__title">
+					Happy 50th Birthday, Mummy!
+					<span class="hero__badge">50</span>
+				</h1>
+				<p class="hero__subtitle">A golden milestone. With love, always.</p>
+
+				<div class="actions">
+					<button id="confettiButton" class="btn btn--gold" aria-label="Celebrate with confetti">🎉 Happy Birthday!</button>
+				</div>
+
+				<section class="countdown" aria-live="polite">
+					<h2 class="countdown__title">Countdown to 25 Aug 2025</h2>
+					<div class="countdown__grid" role="timer" aria-atomic="true">
+						<div class="timebox"><span id="days" class="timebox__num">–</span><span class="timebox__label">Days</span></div>
+						<div class="timebox"><span id="hours" class="timebox__num">–</span><span class="timebox__label">Hours</span></div>
+						<div class="timebox"><span id="minutes" class="timebox__num">–</span><span class="timebox__label">Minutes</span></div>
+						<div class="timebox"><span id="seconds" class="timebox__num">–</span><span class="timebox__label">Seconds</span></div>
+					</div>
+					<p id="countdownMessage" class="countdown__message" aria-live="polite"></p>
+				</section>
+			</div>
+
+			<div class="hero__photo">
+				<img src="./Photo_2.jpeg" alt="Mummy smiling" loading="eager" />
+				<div class="hero__ring"></div>
+			</div>
+		</div>
+	</header>
+
+	<main>
+		<section class="note container">
+			<div class="card reveal">
+				<h3 class="card__title">A little note</h3>
+				<p class="card__text">
+					Dear Mummy, thank you for your endless love, strength, and warmth. You make every day brighter with your smile and kindness. Wishing you joy, health, and all the happiness your heart can hold. Happy 50th!
+				</p>
+			</div>
+			<div class="card reveal">
+				<h3 class="card__title">હૃદયથી શુભેચ્છા</h3>
+				<p class="card__text">
+					પ્રિય મમ્મી, તું અમારી શક્તિ અને ખુશી છે. તારા પ્રેમ, સંભાળ અને સ્મિત માટે ઘણો આભાર. હંમેશા સ્વસ્થ અને ખુશ રહેજે, અને જે ઇચ્છે છે તે બધું પૂરું થાય. સુવર્ણ 50મા જન્મદિનની ખૂબ ખૂબ શુભેચ્છાઓ! 🎉
+				</p>
+			</div>
+		</section>
+
+		<section class="gallery container">
+			<h2 class="section__title">Memories we cherish</h2>
+			<div class="grid">
+				<figure class="grid__item reveal"><img src="./Photo_2.jpeg" alt="Mummy - memory 1" loading="lazy" /></figure>
+				<figure class="grid__item reveal"><img src="./Photo_3.jpeg" alt="Mummy - memory 2" loading="lazy" /></figure>
+				<figure class="grid__item reveal"><img src="./Photo_4.jpeg" alt="Mummy - memory 3" loading="lazy" /></figure>
+				<figure class="grid__item reveal"><img src="./Photo_5.jpeg" alt="Mummy - memory 4" loading="lazy" /></figure>
+				<figure class="grid__item reveal"><img src="./Photo_6.jpeg" alt="Mummy - memory 5" loading="lazy" /></figure>
+				<figure class="grid__item reveal"><img src="./Photo_1.jpeg" alt="Mummy - memory 6" loading="lazy" /></figure>
+			</div>
+		</section>
+	</main>
+
+	<footer class="footer">
+		<div class="container footer__content">
+			<p>Made with love for Mummy’s golden jubilee ✨</p>
+		</div>
+	</footer>
+
+	<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js" defer></script>
+	<script src="./script.js" defer></script>
+</body>
+</html>
